@@ -1,0 +1,34 @@
+{
+  "expo": {
+    "name": "ArcadeMind",
+    "slug": "ArcadeMind",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/arcademind.jpeg",
+    "userInterfaceStyle": "light",
+    "newArchEnabled": true,
+    "splash": {
+      "image": "./assets/arcademind.jpeg",
+      "resizeMode": "contain"
+    },
+    "ios": {
+      "supportsTablet": true
+    },
+    "android": {
+      "adaptiveIcon": {
+        "foregroundImage": "./assets/adaptive-icon.png",
+        "backgroundColor": "#ffffff"
+      },
+      "edgeToEdgeEnabled": true,
+      "package": "com.pietroponciano.Game"
+    },
+    "web": {
+      "favicon": "./assets/favicon.png"
+    },
+    "extra": {
+      "eas": {
+        "projectId": "5fc1dfd1-e7d0-4bc7-8b4e-1e4f769dbef8"
+      }
+    }
+  }
+}
